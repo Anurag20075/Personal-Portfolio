@@ -7,7 +7,7 @@ import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Journey from './components/Journey';
 import Services from './components/Services';
-import Testimonials from './components/Testimonials';
+
 import Marquee from './components/Marquee';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -51,7 +51,6 @@ const App: React.FC = () => {
         <Projects />
         <Journey />
         <Services />
-        {/* <Testimonials /> */}
         <Marquee />
         <Contact />
       </main>
